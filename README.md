@@ -1,10 +1,10 @@
-# Astro Starter Kit: Minimal
+# Proyecto propio de mi propio perfil
+Proyecto hecho con la menor cantidad de IA, para aprender más sobre este proyecto y saber cada parte de él.
 
-```sh
-pnpm create astro@latest -- --template minimal
-```
+Aquí compartiré todo lo que yo sé, además de actualizalo a medida que avance con mi vida, mis proyectos y mis conocimientos.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+A lo largo de este repositorio se verá mi avance en la vida y en mi profesionalismo.
+
 
 ## 🚀 Project Structure
 
@@ -40,4 +40,3 @@ All commands are run from the root of the project, from a terminal:
 
 ## 👀 Want to learn more?
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
