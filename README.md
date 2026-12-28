@@ -5,6 +5,13 @@ Aquí compartiré todo lo que yo sé, además de actualizalo a medida que avance
 
 A lo largo de este repositorio se verá mi avance en la vida y en mi profesionalismo.
 
+# Fases del proyecto
+-[ ] Primera versión en español
+-[ ] Página sobre mi.
+-[ ] Redes, Experiencia, Tecnologías, cursos y lo que hago en la actualidad.
+-[ ] Portafolio de mis otros trabajos.
+-[ ] Video de presentación.
+
 
 ## 🚀 Project Structure
 
